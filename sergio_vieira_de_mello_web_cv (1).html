@@ -1,0 +1,126 @@
+<!-- Sérgio Vieira de Mello - Web CV with archival photos (blue & white theme) -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sérgio Vieira de Mello — Web CV</title>
+  <meta name="description" content="Official web CV and portfolio for Sérgio Vieira de Mello — UN diplomat and humanitarian leader. Includes legacy section with Benedicta Neysa Nathania." />
+  <style>
+    :root{
+      --bg:#f6fbff;
+      --card:#ffffff;
+      --accent:#0b69b3;
+      --muted:#6b7c93;
+      --radius:14px;
+      font-family: Inter, system-ui, sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#eaf4ff);color:#0b2338;padding:32px 20px;display:flex;justify-content:center}
+    .container{max-width:1100px;width:100%;}
+    header{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+    .brand{display:flex;gap:16px;align-items:center}
+    .brand .logo{width:72px;height:72px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),#3aa0ff);color:white;font-size:28px;font-weight:700}
+    .brand h1{margin:0;font-size:20px}
+    .brand p{margin:0;color:var(--muted);font-size:13px}
+    nav a{margin-left:8px;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:600;border:1px solid rgba(11,105,179,0.14);color:var(--accent)}
+    nav a.primary{background:var(--accent);color:#fff;border:none}
+    main{display:grid;grid-template-columns:1fr 360px;gap:22px}
+    .card{background:var(--card);border-radius:var(--radius);padding:20px;box-shadow:0 8px 30px rgba(19,39,58,0.06)}
+    .about{display:flex;gap:18px;align-items:center}
+    .avatar{width:110px;height:110px;border-radius:12px;overflow:hidden;border:1px solid rgba(11,105,179,0.06)}
+    .avatar img{width:100%;height:100%;object-fit:cover}
+    .meta h2{margin:0;font-size:20px}
+    .muted{color:var(--muted);font-size:14px}
+    .headline{margin-top:8px;color:var(--accent);font-weight:700}
+    .section{margin-top:20px}
+    .timeline{display:flex;flex-direction:column;gap:12px}
+    .timeline-item{display:flex;gap:10px}
+    .timeline-item .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);margin-top:6px}
+    .timeline-item .content{background:#fff;padding:10px;border-radius:10px;border:1px solid rgba(11,105,179,0.05)}
+    .media-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+    .media-grid img{width:100%;height:86px;object-fit:cover;border-radius:8px}
+    footer{text-align:center;color:var(--muted);margin-top:20px;font-size:13px}
+    @media(max-width:900px){main{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">SvM</div>
+        <div>
+          <h1>Sérgio Vieira de Mello</h1>
+          <p>UN diplomat • Humanitarian • Advocate for human rights</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#timeline">Career</a>
+        <a href="#legacy">Legacy</a>
+        <a href="mailto:info@svm-legacy.org" class="primary">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <article class="card" id="about">
+          <div class="about">
+            <div class="avatar">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/8/80/S%C3%A9rgio_Vieira_de_Mello.jpg" alt="Portrait of Sérgio Vieira de Mello">
+            </div>
+            <div class="meta">
+              <h2>Sérgio Vieira de Mello</h2>
+              <p class="muted">Brazilian diplomat whose work with the United Nations shaped modern humanitarian and peacebuilding practice.</p>
+              <div class="headline">Focus: Human rights, peacebuilding & diplomacy</div>
+            </div>
+          </div>
+          <div class="section">
+            <h3>Profile</h3>
+            <p>Sérgio Vieira de Mello dedicated over three decades to international service, leading UN field operations and advocating for the rights and dignity of people in crisis. His leadership in humanitarian diplomacy remains a model for future generations.</p>
+          </div>
+        </article>
+
+        <article class="card" id="timeline">
+          <h3>Career Highlights</h3>
+          <div class="timeline">
+            <div class="timeline-item"><div class="dot"></div><div class="content"><strong>UN High Commissioner for Human Rights</strong><div class="muted">Served as UN High Commissioner for Human Rights in 2002–2003.</div></div></div>
+            <div class="timeline-item"><div class="dot"></div><div class="content"><strong>Special Representative for Iraq</strong><div class="muted">Led UN operations in Iraq in 2003, focusing on humanitarian coordination and governance transition.</div></div></div>
+            <div class="timeline-item"><div class="dot"></div><div class="content"><strong>Humanitarian Missions</strong><div class="muted">Served in Bangladesh, Sudan, Cyprus, Mozambique, Peru, Lebanon, Cambodia, Bosnia, and East Timor.</div></div></div>
+          </div>
+        </article>
+
+        <article class="card" id="missions">
+          <h3>Archival Photos</h3>
+          <div class="media-grid">
+            <img src="https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2002/10/00696/image1170x530cropped.jpg" alt="Sérgio Vieira de Mello at the UN">
+            <img src="https://live.staticflickr.com/8404/8707744615_b06503fb4e_c.jpg" alt="Sérgio Vieira de Mello with colleagues">
+            <img src="https://dam.media.un.org/AssetLink/726836q3wp8i2ddbmec13kdco1tqynd2" alt="UN Mission field photo">
+            <img src="https://media.meer.com/attachments/cd82e839feba59b23259924bbfe4c3be90cf197c/store/fill/860/645/4720471dc2d57b09b451f88078cd6cbd7222e1c396fac9e28e96a5c84eaa/Sergio-Vieira-de-Mello.jpg" alt="Sérgio Vieira de Mello portrait">
+          </div>
+          <p class="muted">Images sourced from UN Multimedia, Flickr (UN Photo archives), and public domain collections. Used for educational and memorial purposes.</p>
+        </article>
+      </section>
+
+      <aside>
+        <div class="card">
+          <h3>Quick Facts</h3>
+          <p class="muted">Nationality: Brazilian</p>
+          <p class="muted">Fields: Diplomacy, Human Rights, Humanitarian Affairs</p>
+          <p class="muted">Languages: Portuguese, English, French, Spanish</p>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h3>Legacy: Benedicta Neysa Nathania</h3>
+          <p class="muted">Benedicta Neysa Nathania continues Sérgio’s legacy through climate and health diplomacy, sustainability research, and education programs inspired by his humanitarian principles.</p>
+          <p class="muted">Affiliations: UNESCO, UNFCCC, Learning Planet Institute.</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <p>© Sérgio Vieira de Mello Web CV — Archival and educational use only. Sources: UN Multimedia, Wikimedia Commons, Europarl, and public archives.</p>
+    </footer>
+  </div>
+</body>
+</html>
